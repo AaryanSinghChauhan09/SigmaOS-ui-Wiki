@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ui-wiki-maintenance
-description: Maintain SigmaOS-ui-Wiki (sigmaos): Wiki documentation repository for SigmaOS-ui
+description: "Maintain SigmaOS-ui-Wiki (sigmaos): Wiki documentation repository for SigmaOS-ui"
 ---
 
 # SigmaOS-ui-Wiki Maintenance & Parity Skill
