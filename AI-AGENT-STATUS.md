@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~78 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix broken local links and missing referenced files (2026-12-21)
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -22,6 +22,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** wiki-documentation
 - **Depends on:** SigmaOS-ui
+
+## What's next
+
+- **Declared maturity:** `Stable`
+- **Test evidence:** Wiki pages published to GitHub
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
