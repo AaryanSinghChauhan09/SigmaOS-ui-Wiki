@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ui-Wiki
 - **Description:** Wiki documentation repository for SigmaOS-ui
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 1 shell script(s), ~78 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken local links and missing referenced files (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
