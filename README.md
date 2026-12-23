@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-ui) — declared dependency
+- [SigmaOS-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-ui) — Cross-framework UI kit for SigmaOS apps — shared design tokens resolved live from the active theme
