@@ -8,6 +8,7 @@ kind = "documentation"
 version = "1.0.0"
 format = "source"
 id = "SigmaOS-ui-Wiki"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Wiki documentation repository for SigmaOS-ui"
 
